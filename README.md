@@ -19,7 +19,7 @@
 
 ## 👩‍💻 About Me
 
-Cloud DevOps Engineer with **3+ years of experience** building, automating, deploying, and supporting cloud infrastructure and cloud-native applications across AWS and Azure. I work across Infrastructure as Code, CI/CD automation, container platforms, monitoring, security integration, and cloud operations.
+Cloud DevOps Engineer with **3.5+ years of experience** building, automating, deploying, and supporting cloud infrastructure and cloud-native applications across AWS and Azure. I work across Infrastructure as Code, CI/CD automation, container platforms, monitoring, security integration, and cloud operations.
 
 My experience includes building **30+ reusable Terraform modules**, automating multi-region AWS deployments, supporting Amazon Connect platform components and AWS serverless integrations, and implementing monitoring and security controls for cloud workloads.
 
